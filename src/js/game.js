@@ -4,6 +4,7 @@ import { Resources, ResourceLoader } from './resources.js'
 import { Tree } from './tree'
 import { Chicken } from './chicken'
 import { Background } from './background.js'
+import { Level } from './level.js'
 
 export class Game extends Engine {
 
@@ -18,8 +19,19 @@ export class Game extends Engine {
 
         // voeg hier het level toe
         //
+
+        const level = new Level()
+        this.add('level', level)
+
         // start het level
         //
+
+        this.goToScene('level');
+
+
+
+
+
 
     }
 }
